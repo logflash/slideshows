@@ -1,0 +1,11 @@
+{
+  "name": "slideshows",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "slides:new": "node new.js",
+    "build": "corepack pnpm --filter \"./decks/*\" --workspace-concurrency=1 run build",
+    "test": "corepack pnpm --filter \"./decks/*\" run --if-present test"
+  },
+  "packageManager": "pnpm@10.34.5"
+}

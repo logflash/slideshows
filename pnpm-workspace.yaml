@@ -1,0 +1,7 @@
+packages:
+  - 'decks/*'
+  - shared
+  - template
+
+allowBuilds:
+  esbuild: true
